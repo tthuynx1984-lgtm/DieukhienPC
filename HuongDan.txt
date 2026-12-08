@@ -1,0 +1,67 @@
+﻿ĐIỀU KHIỂN PC TỪ ĐIỆN THOẠI – phiên bản 1.0
+==================================================
+
+Máy tính Windows chạy chương trình nhỏ này; điện thoại chỉ cần trình duyệt
+(Chrome/Safari) là xem được màn hình, bấm chuột, gõ phím (cả tiếng Việt).
+Không cần cài ứng dụng trên điện thoại, không cần tài khoản.
+
+A. CÀI LẦN ĐẦU TRÊN MÁY TÍNH (không phải cài thêm gì)
+ 1. Trước khi giải nén: chuột phải file zip → Properties → tick "Unblock" → OK
+    (để Windows không chặn file). Giải nén ra chỗ cố định, ví dụ D:\DieuKhienPC
+ 2. Bấm đúp TaoVaChay.bat → máy tự tạo DieuKhienPC.exe bằng công cụ có sẵn
+    trong Windows rồi mở chương trình.
+ 3. Lần đầu chạy, Windows hỏi tường lửa: tick CẢ HAI ô (Private và Public)
+    rồi bấm "Allow access". Nếu lỡ bấm Cancel: bấm nút "Mở tường lửa cho
+    chương trình..." trong cửa sổ (cần quyền Admin).
+ 4. Lần sau chỉ cần mở DieuKhienPC.exe, hoặc tick "Tự chạy chương trình mỗi
+    khi đăng nhập Windows".
+
+B. KẾT NỐI TỪ ĐIỆN THOẠI
+ 1. Điện thoại bắt cùng Wi-Fi / cùng mạng với máy tính.
+ 2. Mở Chrome (Android) hoặc Safari (iPhone), gõ đúng địa chỉ đang hiện trên
+    cửa sổ chương trình, ví dụ:  http://192.168.1.10:8765
+ 3. Nhập mã PIN hiện trên cửa sổ → Kết nối.
+ 4. Mẹo: xoay ngang điện thoại để xem rõ; trong menu trình duyệt chọn
+    "Thêm vào màn hình chính" để lần sau mở bằng 1 chạm.
+
+C. CÁCH DÙNG TRÊN ĐIỆN THOẠI
+ • Chế độ Chạm: chạm = nhấp chuột trái · chạm 2 lần = nhấp đúp ·
+   chạm giữ = chuột phải · kéo 1 ngón = kéo thả.
+ • Chế độ Touchpad (bấm chính xác hơn): kéo 1 ngón = di chuột · chạm = nhấp ·
+   chạm giữ = chuột phải · hàng nút Chuột trái / Giữ kéo / Chuột phải ở dưới.
+ • Hai ngón: phóng to, thu nhỏ, di chuyển khung nhìn.
+ • Dải ▲▼ bên phải: con lăn chuột (kéo lên/xuống; chạm nửa trên/dưới = 1 nấc).
+ • Nút bàn phím: gõ chữ (có tiếng Việt), Esc, Tab, Enter, mũi tên, Del,
+   Ctrl/Alt/Shift/Win, Ctrl+C/V/Z/S, Alt+Tab, Win+D, F1–F12, âm lượng...
+   Ctrl/Alt/Shift/Win: chạm 1 lần = giữ cho phím kế tiếp; chạm nhanh 2 lần =
+   khóa giữ (chạm lại để nhả).
+ • Menu ☰: chọn màn hình (máy có 2 màn hình), chất lượng hình, độ nhạy
+   touchpad, Clipboard (chép/dán chữ giữa điện thoại và máy tính),
+   Khóa máy, Khởi động lại, Tắt máy.
+
+D. ĐIỀU KHIỂN KHI Ở XA (khác mạng)
+ Cài Tailscale (miễn phí, tailscale.com) trên cả máy tính và điện thoại,
+ đăng nhập cùng một tài khoản. Cửa sổ chương trình sẽ hiện thêm dòng
+ địa chỉ có chữ (Tailscale), dạng http://100.x.x.x:8765 → dùng địa chỉ đó.
+ Đường truyền qua Tailscale được mã hóa. Không nên mở cổng (port forwarding)
+ của modem ra Internet.
+
+E. LƯU Ý
+ • Đóng cửa sổ chương trình = tắt điều khiển từ xa. Cửa sổ luôn hiện điện
+   thoại nào đang điều khiển và nhật ký kết nối.
+ • Nhập sai mã PIN 5 lần sẽ bị khóa tạm (30 giây, sai tiếp thì lâu dần).
+   Đổi mã: sửa ô Mã PIN → "Lưu mã" (hoặc "Tạo mã mới"); điện thoại đang kết
+   nối phải nhập mã mới.
+ • Không xem/điều khiển được màn hình khóa của Windows và hộp thoại UAC
+   (Windows chặn vì bảo mật). Cửa sổ chạy quyền Administrator chỉ điều khiển
+   được khi chương trình cũng mở bằng "Run as administrator".
+ • Máy cơ quan: nên hỏi bộ phận IT trước khi bật điều khiển từ xa và mở
+   tường lửa.
+ • Phần mềm diệt virus có thể cảnh báo vì chương trình điều khiển chuột/phím.
+   Toàn bộ mã nguồn nằm trong DieuKhienPC.cs để bạn hoặc IT kiểm tra.
+ • Cài đặt (mã PIN, cổng) lưu ở  %APPDATA%\DieuKhienPC\caidat.txt
+   Muốn đổi cổng (mặc định 8765) thì sửa dòng port= trong file đó.
+
+F. GỠ BỎ
+ Bỏ tick "Tự chạy...", đóng chương trình, xóa thư mục chương trình và thư mục
+ %APPDATA%\DieuKhienPC
